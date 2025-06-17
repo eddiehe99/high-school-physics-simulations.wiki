@@ -21,5 +21,5 @@
 ## 物理可视化教学平台（Lisa）
 
 - [online website](https://ph.lisa23.com/)
-- [repository](https://github.com/Lisa94destiny/physics-simulation)
+- [GitHub repository](https://github.com/Lisa94destiny/physics-simulation)
 
