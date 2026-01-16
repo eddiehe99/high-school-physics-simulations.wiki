@@ -15,6 +15,7 @@
 ## GeoGebra Demos
 
 - [GeoGebra高中物理资源库——云南省哲学社会科学规划教育学项目（AD20003）](https://www.geogebra.org/u/ggbkeitizu)
+- [GeoGebra物理可视化资源库](https://www.geogebra.org/m/phhgubfg)
 
 # Other simulations
 
