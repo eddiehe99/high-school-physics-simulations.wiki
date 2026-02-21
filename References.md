@@ -17,10 +17,4 @@
 - [GeoGebra高中物理资源库——云南省哲学社会科学规划教育学项目（AD20003）](https://www.geogebra.org/u/ggbkeitizu)
 - [GeoGebra物理可视化资源库](https://www.geogebra.org/m/phhgubfg)
 
-# Other simulations
-
-## 物理可视化教学平台（Lisa）
-
-- [online website](https://ph.lisa23.com/)
-- [GitHub repository](https://github.com/Lisa94destiny/physics-simulation)
 
